@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知境交互知识实验">
+  <title>单摆运动实验室 · 知境 ZENITHA</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <script defer src="../assets/js/common.js"></script>
+  <script defer src="../assets/js/labs/pendulum.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">知</span>
+      <span>知境 <small>ZENITHA</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../index.html#subjects">学科空间</a>
+      <a href="../index.html#labs">精选实验</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn theme-toggle" id="themeToggle" type="button">☼ 浅色</button>
+      <button class="btn menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <a class="pill" href="../subjects/physics.html">← 返回物理空间</a>
+      <div class="eyebrow lab-hero-eyebrow">PHYSICS / MOTION</div>
+      <h1 class="title-phrases">
+        <span class="phrase">单摆运动</span>
+        <span class="phrase gradient-text">实验室</span>
+      </h1>
+      <p>改变摆长和初始角度，观察摆球运动与周期估算。让运动规律先被看见，再理解背后的近似模型。</p>
+    </div>
+  </section>
+  <section class="section section-tight">
+    <div class="container">
+      <div class="lab-layout">
+        <div class="card visual-panel">
+          <div class="section-head">
+            <div>
+              <span class="tag">LIVE CANVAS</span>
+              <h3 class="visual-panel-title">摆球运动</h3>
+            </div>
+            <span class="pill">持续反馈</span>
+          </div>
+          <canvas id="pendulumCanvas" aria-label="单摆运动动态画布"></canvas>
+          <div class="notice">小角度近似下，周期约为 T = 2π√(L/g)。实际大摆角运动与此近似会有差异。</div>
+        </div>
+        <aside class="card control-panel">
+          <span class="eyebrow">Change the conditions</span>
+          <h3 class="control-panel-title">调整条件</h3>
+          <p class="text-sm">先改变摆长，再观察周期读数。</p>
+          <div class="control-row">
+            <div class="control-head">
+              <label for="length">摆长 · L</label>
+              <output class="control-value" id="lengthValue">1.5 m</output>
+            </div>
+            <input id="length" type="range" min=".5" max="2.5" step=".1" value="1.5">
+          </div>
+          <div class="control-row">
+            <div class="control-head">
+              <label for="angle">初始角度</label>
+              <output class="control-value" id="angleValue">25°</output>
+            </div>
+            <input id="angle" type="range" min="5" max="60" step="1" value="25">
+          </div>
+          <div class="card card-pad period-card">
+            <label>理论周期估算</label>
+            <div class="period-value">
+              <output id="periodValue">2.46 s</output>
+            </div>
+          </div>
+          <button class="btn btn-primary" id="resetExperiment" type="button">↺ 重置实验</button>
+        </aside>
+      </div>
+      <div class="explain-grid">
+        <article class="card explain-card">
+          <span class="tag">01 / 观察</span>
+          <h3 class="card-title-spaced">摆长影响</h3>
+          <p>摆长越长，周期通常越大，摆动节奏更慢。</p>
+        </article>
+        <article class="card explain-card">
+          <span class="tag">02 / 对比</span>
+          <h3 class="card-title-spaced">角度影响</h3>
+          <p>小角度时，周期公式对初始角度不敏感；大角度时简化公式误差增大。</p>
+        </article>
+        <article class="card explain-card">
+          <span class="tag">03 / 原理</span>
+          <h3 class="card-title-spaced">周期关系</h3>
+          <p>理想单摆的小角度周期与摆球质量无关，主要取决于摆长和重力加速度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-row">
+    <span>知境 · ZENITHA</span>
+    <a href="../index.html">返回首页 ↑</a>
+  </div>
+</footer>
+</body>
+</html>

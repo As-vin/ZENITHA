@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知境 ZENITHA 学科探索空间">
+  <title>学科空间 · 知境 ZENITHA</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <script defer src="../assets/js/catalog.js"></script>
+  <script defer src="../assets/js/common.js"></script>
+  <script defer src="../assets/js/subject.js"></script>
+</head>
+<body data-subject="physics">
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">知</span>
+      <span>知境 <small>ZENITHA</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../index.html#subjects">全部学科</a>
+      <a href="../index.html#labs">精选实验</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn theme-toggle" id="themeToggle" type="button">☼ 浅色</button>
+      <button class="btn menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <a class="pill" href="../index.html">← 返回知境首页</a>
+      <div class="eyebrow page-hero-eyebrow" data-subject-en>DISCIPLINE</div>
+      <h1 data-subject-title>学科空间</h1>
+      <p data-subject-desc>从好奇出发，探索规律。</p>
+    </div>
+  </section>
+  <section class="section section-tight">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Explore & experiment</span>
+          <h2>从这里开始</h2>
+        </div>
+        <p>每个知识模块都尽量遵循“先观察、再操作、后解释”的学习节奏。</p>
+      </div>
+      <div class="grid grid-3" id="subjectLabs">
+        <div class="card empty-state">正在加载内容…</div>
+      </div>
+      <div class="notice notice-spaced">这是持续扩展中的原型。标记为“规划中”的方向是内容路线展示，并不代表交互实验已经完成。</div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-row">
+    <span>© <span data-year></span> 知境 · ZENITHA</span>
+    <a href="../项目简介.md">项目简介</a>
+  </div>
+</footer>
+</body>
+</html>

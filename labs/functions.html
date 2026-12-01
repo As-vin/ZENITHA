@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知境交互知识实验">
+  <title>函数形态实验室 · 知境 ZENITHA</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <script defer src="../assets/js/common.js"></script>
+  <script defer src="../assets/js/labs/functions.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">知</span>
+      <span>知境 <small>ZENITHA</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../index.html#subjects">学科空间</a>
+      <a href="../index.html#labs">精选实验</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn theme-toggle" id="themeToggle" type="button">☼ 浅色</button>
+      <button class="btn menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <a class="pill" href="../subjects/mathematics.html">← 返回数学空间</a>
+      <div class="eyebrow lab-hero-eyebrow">MATHEMATICS / INTERACTIVE LAB</div>
+      <h1 class="title-phrases">
+        <span class="phrase">函数形态</span>
+        <span class="phrase gradient-text">实验室</span>
+      </h1>
+      <p>拖动参数，观察一条简单的抛物线如何改变形状与位置。先玩一玩，再读懂公式。</p>
+    </div>
+  </section>
+  <section class="section section-tight">
+    <div class="container">
+      <div class="lab-layout">
+        <div class="card visual-panel">
+          <div class="section-head">
+            <div>
+              <span class="tag">LIVE CANVAS</span>
+              <h3 class="visual-panel-title">函数实时图像</h3>
+            </div>
+            <span class="pill">即时反馈</span>
+          </div>
+          <canvas id="functionCanvas" aria-label="函数图像画布"></canvas>
+          <div class="notice">
+            <strong id="equation">y = 1.0(x + 0.0)² + 0.0</strong><br>
+            紫色点表示抛物线顶点；坐标网格用于观察相对变化。
+          </div>
+        </div>
+        <aside class="card control-panel">
+          <span class="eyebrow">Try it yourself</span>
+          <h3 class="control-panel-title">调整参数</h3>
+          <p class="text-sm">不必担心弄错，任何时候都可以重置。</p>
+          <div class="control-row">
+            <div class="control-head">
+              <label for="paramA">开口与宽窄 · a</label>
+              <output class="control-value" id="valueA">1.0</output>
+            </div>
+            <input id="paramA" type="range" min="-2" max="2" step=".1" value="1">
+          </div>
+          <div class="control-row">
+            <div class="control-head">
+              <label for="paramB">水平位置 · h</label>
+              <output class="control-value" id="valueB">0.0</output>
+            </div>
+            <input id="paramB" type="range" min="-3" max="3" step=".1" value="0">
+          </div>
+          <div class="control-row">
+            <div class="control-head">
+              <label for="paramC">垂直位置 · k</label>
+              <output class="control-value" id="valueC">0.0</output>
+            </div>
+            <input id="paramC" type="range" min="-3" max="3" step=".1" value="0">
+          </div>
+          <button class="btn btn-primary" id="resetExperiment" type="button">↺ 重置实验</button>
+        </aside>
+      </div>
+      <div class="explain-grid">
+        <article class="card explain-card">
+          <span class="tag">01 / 观察</span>
+          <h3 class="card-title-spaced">开口方向</h3>
+          <p>当 a 为正，抛物线开口向上；当 a 为负，开口向下。a 的绝对值越大，曲线越窄。</p>
+        </article>
+        <article class="card explain-card">
+          <span class="tag">02 / 操作</span>
+          <h3 class="card-title-spaced">移动顶点</h3>
+          <p>改变水平参数 h 与垂直参数 k，顶点会沿着坐标平面移动，形状规律保持不变。</p>
+        </article>
+        <article class="card explain-card">
+          <span class="tag">03 / 原理</span>
+          <h3 class="card-title-spaced">顶点式</h3>
+          <p>图像对应 y = a(x − h)² + k。顶点坐标为 (h, k)，a 决定开口方向和伸展程度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-row">
+    <span>知境 · ZENITHA</span>
+    <a href="../index.html">返回首页 ↑</a>
+  </div>
+</footer>
+</body>
+</html>

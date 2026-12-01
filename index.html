@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="知境 ZENITHA：通过交互实验、动态视觉与清晰讲解，探索万物的内在规律。">
+  <title>知境 · ZENITHA — 探索万物的内在规律</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script defer src="assets/js/catalog.js"></script>
+  <script defer src="assets/js/common.js"></script>
+  <script defer src="assets/js/home.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="知境首页">
+      <span class="brand-mark">知</span>
+      <span>知境 <small>ZENITHA</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#subjects">学科空间</a>
+      <a href="#labs">精选实验</a>
+      <a href="#method">探索方式</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn theme-toggle" id="themeToggle" type="button">☼ 浅色</button>
+      <button class="btn menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">A living atlas of ideas</span>
+        <h1 class="title-phrases">
+          <span class="phrase">让抽象的规律，</span>
+          <span class="phrase gradient-text">变得触手可及。</span>
+        </h1>
+        <p class="hero-copy">从一个好奇的问题出发。拖动、观察、比较，再亲手发现隐藏在现象背后的规律。学习不必始于答案，也可以始于一次探索。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#labs">开始探索 <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="#subjects">浏览学科空间</a>
+        </div>
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="globalSearch" type="search" placeholder="搜索知识点，例如：函数、波形、物理…" autocomplete="off" aria-label="搜索知识点">
+          <div class="search-results hidden" id="searchResults" role="listbox"></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="抽象发光球体与轨道动画" role="img">
+        <div class="orbit-scene">
+          <div class="orb-core"></div>
+          <div class="orb-ring"></div>
+          <div class="orb-ring ring-two"></div>
+          <span class="orb-dot"></span>
+          <span class="orb-dot dot-two"></span>
+          <div class="float-note note-a"><strong>Observe</strong>观察现象</div>
+          <div class="float-note note-b"><strong>Discover</strong>发现规律</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="subjects">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Seven worlds, endless questions</span>
+          <h2>进入你的学科空间</h2>
+        </div>
+        <p>从语言到自然，从数字到生命。每一个入口，都是理解世界的一种新方式。</p>
+      </div>
+      <div class="grid grid-4" id="subjectGrid">
+        <div class="card empty-state">正在加载学科…</div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-alt" id="labs">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Touch the idea</span>
+          <h2>精选交互实验</h2>
+        </div>
+        <p>无需先记住公式。先改变一个参数，看看世界如何回应。</p>
+      </div>
+      <div class="grid grid-3" id="featuredLabs">
+        <div class="card empty-state">正在加载实验…</div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="method">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Learn by discovering</span>
+          <h2>让理解自然发生</h2>
+        </div>
+        <p>借鉴游戏设计中的渐进式引导与即时反馈，让每次操作都成为理解的一部分。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card card-pad">
+          <span class="tag">01 / 观察</span>
+          <h3 class="card-title-spaced">先看见现象</h3>
+          <p>用动态画面建立直觉，不让抽象术语成为探索的第一道门槛。</p>
+        </article>
+        <article class="card card-pad">
+          <span class="tag">02 / 操作</span>
+          <h3 class="card-title-spaced">亲手改变条件</h3>
+          <p>通过滑块、切换与对比，让变量和结果之间的关系变得清晰。</p>
+        </article>
+        <article class="card card-pad">
+          <span class="tag">03 / 理解</span>
+          <h3 class="card-title-spaced">从发现走向原理</h3>
+          <p>最后再呈现公式、解释与适用边界，把体验沉淀为真正的理解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-row">
+    <span>© <span data-year></span> 知境 · ZENITHA</span>
+    <span>一个持续生长的交互式知识探索原型</span>
+    <a href="项目简介.md">项目简介</a>
+  </div>
+</footer>
+</body>
+</html>

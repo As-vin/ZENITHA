@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知境交互知识实验">
+  <title>波形重构实验室 · 知境 ZENITHA</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <script defer src="../assets/js/common.js"></script>
+  <script defer src="../assets/js/labs/fourier.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">知</span>
+      <span>知境 <small>ZENITHA</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../index.html#subjects">学科空间</a>
+      <a href="../index.html#labs">精选实验</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn theme-toggle" id="themeToggle" type="button">☼ 浅色</button>
+      <button class="btn menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <a class="pill" href="../subjects/mathematics.html">← 返回数学空间</a>
+      <div class="eyebrow lab-hero-eyebrow">MATHEMATICS / SIGNALS</div>
+      <h1 class="title-phrases">
+        <span class="phrase">波形重构</span>
+        <span class="phrase gradient-text">实验室</span>
+      </h1>
+      <p>改变叠加项数，观察多个正弦分量如何逐步近似方波。画面用于建立直觉，真实傅里叶分析还涉及系数、相位与信号条件。</p>
+    </div>
+  </section>
+  <section class="section section-tight">
+    <div class="container">
+      <div class="lab-layout">
+        <div class="card visual-panel">
+          <div class="section-head">
+            <div>
+              <span class="tag">LIVE CANVAS</span>
+              <h3 class="visual-panel-title">向量与波形</h3>
+            </div>
+            <span class="pill">动态演示</span>
+          </div>
+          <canvas id="fourierCanvas" aria-label="旋转向量和波形叠加演示"></canvas>
+          <div class="notice">当前演示使用奇次谐波的简化叠加，项数越多，波形边缘通常越接近方波；边缘附近仍会出现过冲现象。</div>
+        </div>
+        <aside class="card control-panel">
+          <span class="eyebrow">Tune the signal</span>
+          <h3 class="control-panel-title">控制波形</h3>
+          <p class="text-sm">观察项数与动画速度的不同作用。</p>
+          <div class="control-row">
+            <div class="control-head">
+              <label for="terms">叠加项数</label>
+              <output class="control-value" id="termsValue">5 项</output>
+            </div>
+            <input id="terms" type="range" min="1" max="15" step="2" value="5">
+          </div>
+          <div class="control-row">
+            <div class="control-head">
+              <label for="speed">动画速度</label>
+              <output class="control-value" id="speedValue">1.0×</output>
+            </div>
+            <input id="speed" type="range" min=".2" max="2.5" step=".1" value="1">
+          </div>
+          <button class="btn btn-primary" id="resetExperiment" type="button">↺ 重置实验</button>
+          <p class="text-xs control-hint">提示：项数是奇数，用于演示方波的奇次谐波结构。</p>
+        </aside>
+      </div>
+      <div class="explain-grid">
+        <article class="card explain-card">
+          <span class="tag">01 / 组成</span>
+          <h3 class="card-title-spaced">多个频率</h3>
+          <p>复杂信号可以在适当条件下表示为多个正弦与余弦分量的叠加。</p>
+        </article>
+        <article class="card explain-card">
+          <span class="tag">02 / 变化</span>
+          <h3 class="card-title-spaced">逐步逼近</h3>
+          <p>增加谐波项数，会让方波的平顶和平底更清晰，但跳变附近仍有过冲。</p>
+        </article>
+        <article class="card explain-card">
+          <span class="tag">03 / 边界</span>
+          <h3 class="card-title-spaced">模型说明</h3>
+          <p>这是用于直观理解的动画，不是任意输入信号的完整傅里叶变换计算器。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-row">
+    <span>知境 · ZENITHA</span>
+    <a href="../index.html">返回首页 ↑</a>
+  </div>
+</footer>
+</body>
+</html>
